@@ -1,0 +1,35 @@
+*{
+margin: 15px 0;
+}
+body{
+background:#222;
+font-family:Arial, sans-seriff;
+align-items:center;
+justify-content: center;
+}
+.nav{
+    background-color: aquamarine;
+    align-content: center;
+}
+nav a{
+    color:red;
+}
+.home h1{
+    color: brown;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.services-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    padding:20px;
+}
+.service-card{
+    color: beige;
+}
+
+@media (max-width:700px){
+    .services-grid{
+        display:grid;
+        grid-template-columns: 1fr;
+    }
+}
